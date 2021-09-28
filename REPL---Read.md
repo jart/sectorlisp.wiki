@@ -1,6 +1,8 @@
-Here is the Read code for the REPL.
+The Read part of the REPL.
 
-This is the first GetToken() version:
+## GetToken()
+
+First version:
 
 ```C
 void GetToken(void) {
@@ -76,3 +78,18 @@ L3:
   return;
 }
 ```
+
+### removing XlatSyntax()
+
+- does account for some good amount of code to initialize (q.syntax table setup)
+- contains a dot '.' which is not absolutely required to parse S-expressions
+- contains '\r' which is replaced by '\r' in GetChar()
+
+To recap what GetToken() is required to do:
+1. skip withespace
+2. return '(' or ')', the S-expression delimiters
+3. or return an ATOM in the q.token buffer
+
+The minimal parsing rules can be rewritten as:
+1. anything below or equal to 0x20 ' ' is treated as whitespace
+2. everything below or equal to 0x29 ')' is a reserved/special character
