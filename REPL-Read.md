@@ -102,6 +102,13 @@ The important thing here is that it is called just after GetToken() ...
 
 ### Intern()
 
+This function finds or stores an ATOM (in q.token) in the q.str region. It does
+so by using every possible short opcode x86 strings instructions:
+
+- cmps -> strcmp()
+- scas -> strchr() / strlen()
+- lods + stos -> strcpy()
+
 ## GetList()
 
 This is just the C version without parsing the '.' and the quote '\'' syntactic sugar.
