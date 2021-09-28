@@ -55,7 +55,7 @@ The goal of this modification is to reduce the number of jumps at the assembler 
   }
 ```
 
-Then reducing the number of calls, because a call is 3 opcodes and a jump is only 2:
+Then reducing the number of calls, because a call is 3 bytes and a [jump][1] is only 2:
 
 ```C
 void GetToken(void) {
@@ -95,3 +95,6 @@ The minimal parsing rules can be rewritten as:
 2. everything below or equal to 0x29 ')' is a reserved/special character
 
 The resulting code can be seen in the repo.
+
+[//]: links
+[1]: http://david.tribble.com/text/goto.html
