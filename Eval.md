@@ -45,7 +45,7 @@ Car:
   ret
 ```
 but, as we are now quite sure that we never pass an `ATOM` to `Car()` or `Cdr()`
-this can simplified as
+this can be simplified as
 ```asm
 Car:
   dec %di
@@ -125,8 +125,17 @@ Bind:                   # Bind(v:di,a:si,e:dx):ax
 ```
 
 ## Eval() v2
-...
+
+By searching a way to save more bytes, I found this page:
+[What is the most minimal implementation of Lisp available?][3]
+where [pbewig commented][4]:
+> The canonical implementation of Lisp is on page 13 of John McCarthy's book; everything else is a library function.
+
+This refers to the [LISP 1.5 Programmer's Manual][2].
+This is the source for the new `Eval()` function, with some adaptations like in `Assoc()` ...
 
 [//]: links
 [1]: http://www-formal.stanford.edu/jmc/recursive/recursive.html
 [2]: http://www.softwarepreservation.org/projects/LISP/book/LISP%201.5%20Programmers%20Manual.pdf
+[3]: https://www.reddit.com/r/lisp/comments/1rhs2v/what_is_the_most_minimal_implementation_of_lisp/
+[4]: https://www.reddit.com/r/lisp/comments/1rhs2v/comment/cdndn47/?utm_source=share&utm_medium=web2x&context=3
