@@ -82,7 +82,7 @@ L3:
 ### removing XlatSyntax()
 
 - because it does account for some good amount of code to initialize (q.syntax table setup)
-- '\r' it is replaced by '\r' in `GetChar()` anyway
+- '\r' it is replaced by '\n' in `GetChar()` anyway
 - '.' is not absolutely required to parse S-expressions
 
 To recap what `GetToken()` is required to do:
