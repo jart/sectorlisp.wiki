@@ -1,6 +1,6 @@
 ## undefined behavior
 
-In [John McCarthy paper][1], what is stated as undefined, is left as is, period.
+What is stated as undefined in [John McCarthy paper][1], is left as is, period.
 
 ```LISP
 (CAR NIL)
