@@ -81,9 +81,9 @@ L3:
 
 ### removing XlatSyntax()
 
-- does account for some good amount of code to initialize (q.syntax table setup)
-- contains a dot '.' which is not absolutely required to parse S-expressions
-- contains '\r' which is replaced by '\r' in GetChar()
+- because it does account for some good amount of code to initialize (q.syntax table setup)
+- '\r' it is replaced by '\r' in GetChar() anyway
+- '.' is not absolutely required to parse S-expressions
 
 To recap what GetToken() is required to do:
 1. skip withespace
@@ -113,7 +113,7 @@ so by using every possible short opcode x86 strings instructions:
 
 This is just the C version without parsing the '.' and the quote '\'' syntactic sugar.
 
-As lists are constructed, it call Cons(), described in the Eval() part.
+As lists are constructed, it call Cons(), described in the [[Eval\(\)|Eval]] page.
 
 [//]: links
 [1]: http://david.tribble.com/text/goto.html
