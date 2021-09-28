@@ -10,6 +10,9 @@ What is stated as undefined in [John McCarthy paper][1], is left as is, period.
 ... may never decide what to answer ...
 ```
 
+It is the user responsibility to feed valid input to the interpreter.
+Our sectorlisp is not able to emit errors or check for border cases.
+
 ## Cons()
 ...
 
