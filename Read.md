@@ -30,7 +30,7 @@ void GetToken(void) {
 }
 ```
 
-The second version use the fact that GetChar() is assumed to never return '\0' via BIOS int 0x10/0x00.
+The second version use the fact that `GetChar()` is assumed to never return '\0' via BIOS int 0x10/0x00.
 The goal of this modification is to reduce the number of jumps at the assembler level.
 
 ```C
@@ -82,10 +82,10 @@ L3:
 ### removing XlatSyntax()
 
 - because it does account for some good amount of code to initialize (q.syntax table setup)
-- '\r' it is replaced by '\r' in GetChar() anyway
+- '\r' it is replaced by '\r' in `GetChar()` anyway
 - '.' is not absolutely required to parse S-expressions
 
-To recap what GetToken() is required to do:
+To recap what `GetToken()` is required to do:
 1. skip withespace
 2. return '(' or ')', the S-expression delimiters
 3. or return an ATOM in the q.token buffer
@@ -102,12 +102,12 @@ The important thing here is that it is called just after GetToken() ...
 
 ### Intern()
 
-This function finds or stores an ATOM (in q.token) in the q.str region. It does
+This function finds or stores an `ATOM` (in `q.token`) in the `q.str` region. It does
 so by using every possible short opcode x86 strings instructions:
 
-- cmps -> strcmp()
-- scas -> strchr() / strlen()
-- lods + stos -> strcpy()
+- `cmps` -> `strcmp()`
+- `scas` -> `strchr()` / `strlen()`
+- `lods` + `stos` -> `stpcpy()`
 
 ## GetList()
 
