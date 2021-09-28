@@ -96,5 +96,17 @@ Then, minimal parsing rules can be stated as:
 
 The resulting code can be seen in the repo.
 
+## GetObject()
+
+The important thing here is that it is called just after GetToken() ...
+
+### Intern()
+
+## GetList()
+
+This is just the C version without parsing the '.' and the quote '\'' syntactic sugar.
+
+As lists are constructed, it call Cons(), described in the Eval() part.
+
 [//]: links
 [1]: http://david.tribble.com/text/goto.html
