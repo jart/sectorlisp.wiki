@@ -90,7 +90,7 @@ To recap what GetToken() is required to do:
 2. return '(' or ')', the S-expression delimiters
 3. or return an ATOM in the q.token buffer
 
-The minimal parsing rules can be rewritten as:
+Then, minimal parsing rules can be stated as:
 1. anything below or equal to 0x20 ' ' is treated as whitespace
 2. everything below or equal to 0x29 ')' is a reserved/special character
 
