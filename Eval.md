@@ -134,8 +134,12 @@ where [pbewig commented][4]:
 This refers to the [LISP 1.5 Programmer's Manual][2].
 This is the source for the new `Eval()` function, with some adaptations like in `Assoc()` ...
 
+_It is possible to run some LISP 1.5 code with the [SIMH][5] simulator for the IBM 7094 on a PC,
+more on that later._
+
 [//]: links
 [1]: http://www-formal.stanford.edu/jmc/recursive/recursive.html
 [2]: http://www.softwarepreservation.org/projects/LISP/book/LISP%201.5%20Programmers%20Manual.pdf
 [3]: https://www.reddit.com/r/lisp/comments/1rhs2v/what_is_the_most_minimal_implementation_of_lisp/
 [4]: https://www.reddit.com/r/lisp/comments/1rhs2v/comment/cdndn47/?utm_source=share&utm_medium=web2x&context=3
+[5]: https://github.com/simh/simh
