@@ -53,7 +53,8 @@ Car:
   ret
 ```
 
-_It there a relation to the "content of the decrement register" on an IBM 704 ? Who knows ?_
+_It there a relation to the "content of the decrement register" on an
+IBM 704 ? Who knows ?_
 
 ### case `ATOM` tag is 1
 
@@ -132,10 +133,11 @@ where [pbewig commented][4]:
 > The canonical implementation of Lisp is on page 13 of John McCarthy's book; everything else is a library function.
 
 This refers to the [LISP 1.5 Programmer's Manual][2].
-This is the source for the new `Eval()` function, with some adaptations like in `Assoc()` ...
+This is the source for the new `Eval()` function, with some adaptations
+like in `Assoc()` ...
 
-_It is possible to run some LISP 1.5 code with the [SIMH][5] simulator for the IBM 7094 on a PC,
-more on that later._
+_It is possible to run the LISP 1.5 code with the [SIMH][5] simulator
+for the IBM 7094 [on your PC][6]._
 
 [//]: links
 [1]: http://www-formal.stanford.edu/jmc/recursive/recursive.html
@@ -143,3 +145,4 @@ more on that later._
 [3]: https://www.reddit.com/r/lisp/comments/1rhs2v/what_is_the_most_minimal_implementation_of_lisp/
 [4]: https://www.reddit.com/r/lisp/comments/1rhs2v/comment/cdndn47/?utm_source=share&utm_medium=web2x&context=3
 [5]: https://github.com/simh/simh
+[6]: http://www.sonoma.edu/users/l/luvisi/lisp/lisp15.tar.gz
