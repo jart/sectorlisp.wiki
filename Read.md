@@ -81,14 +81,14 @@ L3:
 
 ### removing XlatSyntax()
 
-- because it does account for some good amount of code to initialize (q.syntax table setup)
+- because it does account for some good amount of code to initialize (`q.syntax` table setup)
 - '\r' it is replaced by '\n' in `GetChar()` anyway
 - '.' is not absolutely required to parse S-expressions
 
 To recap what `GetToken()` is required to do:
 1. skip withespace
 2. return '(' or ')', the S-expression delimiters
-3. or return an ATOM in the q.token buffer
+3. or return an `ATOM` in the `q.token` buffer
 
 Then, minimal parsing rules can be stated as:
 1. anything below or equal to 0x20 ' ' is treated as whitespace
